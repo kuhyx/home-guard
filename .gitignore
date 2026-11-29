@@ -12,6 +12,8 @@ dist/
 .coverage
 coverage.lcov
 htmlcov/
+coverage.xml
+.nolimit-gaps.json
 *.log
 .DS_Store
 
